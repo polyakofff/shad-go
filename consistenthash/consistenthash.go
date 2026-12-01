@@ -5,7 +5,7 @@ package consistenthash
 import (
 	"crypto/sha256"
 	"encoding/binary"
-	"sort"
+	"slices"
 	"strconv"
 )
 
@@ -71,9 +71,7 @@ func (h *ConsistentHash[N]) RemoveNode(n *N) {
 		h.ring = append(h.ring, hash)
 	}
 
-	sort.Slice(h.ring, func(i, j int) bool {
-		return h.ring[i] < h.ring[j]
-	})
+	slices.Sort(h.ring)
 	h.sorted = true
 }
 
@@ -83,9 +81,7 @@ func (h *ConsistentHash[N]) GetNode(key string) *N {
 	}
 
 	if !h.sorted {
-		sort.Slice(h.ring, func(i, j int) bool {
-			return h.ring[i] < h.ring[j]
-		})
+		slices.Sort(h.ring)
 		h.sorted = true
 	}
 
