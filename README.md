@@ -17,7 +17,7 @@
 | **SQL** | 🟢 [dao (100)](./dao) | 🟢 [ledger (200)](./ledger) | 🟢 [shopfront (100)](./shopfront) | 🟢 [rsem (300)](./rsem) | | |
 | **[HW] Dist Build** | ⚫ [distbuild (1)](./distbuild) | | | | | |
 | **Generics** | 🟢 [genericsum (100)](./genericsum) | 🟢 [treeiter (100)](./treeiter) | 🟢 [consistenthash (200)](./consistenthash) | 🔴 [coverme (300)](./coverme) | | |
-| **Reflect** | ⚪ [reversemap (100)](./reversemap) | 🟡 [jsonlist (100)](./jsonlist) | 🔴 [jsonrpc (100)](./jsonrpc) | ⚪ [excelwriter (200)](./excelwriter) | 🟡 [structtags (100)](./structtags) | |
+| **Reflect** | 🟢 [reversemap (100)](./reversemap) | 🟢 [jsonlist (100)](./jsonlist) | 🟢 [jsonrpc (100)](./jsonrpc) | ⚪ [excelwriter (200)](./excelwriter) | 🟡 [structtags (100)](./structtags) | |
 | **Low level** | ⚪ [illegal (100)](./illegal) | ⚪ [blowfish (100)](./blowfish) | ⚪ [gzep (100)](./gzep) | | | |
 | **Observability** | 🔴 [firegod (200)](./firegod) | | | | | |
 | **Bonus** | ⚪ [smartsched (200)](./smartsched) | 🟡 [wscat (200)](./wscat) | 🟡 [gossip (300)](./gossip) | ⚪ [wasm (300)](./wasm) | ⚪ [psycher (200)](./psycher) | ⚪ [testifycheck (200)](./testifycheck) |
